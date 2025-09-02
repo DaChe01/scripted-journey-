@@ -1,0 +1,127 @@
+# ========================
+# OS / Editor junk files
+# ========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+.vscode/
+.idea/
+*.log
+
+# ========================
+# Credentials / Secrets
+# ========================
+*.env
+*.secret
+*.key
+*.pem
+*.crt
+*.csr
+*.p12
+*.jks
+.aws/
+.gcp/
+.azure/
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# ========================
+# DevOps / CI-CD
+# ========================
+# Jenkins
+jenkins_home/
+plugins/
+secrets/
+war/
+
+# Ansible
+*.retry
+
+# Kubernetes
+*.kube/
+*.yaml.backup
+*.yaml.old
+
+# Docker
+*.pid
+docker-compose.override.yml
+.docker/
+.dockerignore
+
+# ========================
+# Programming / Languages
+# ========================
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+ENV/
+venv/
+
+# Node.js / JavaScript
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+.next/
+dist/
+build/
+
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Go
+bin/
+*.out
+
+# Rust
+target/
+
+# ========================
+# Databases / Cache
+# ========================
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+dump.rdb
+*.pid
+
+# ========================
+# Logs / Temp
+# ========================
+*.log
+*.out
+*.err
+logs/
+tmp/
+cache/
+coverage/
+
+# ========================
+# Testing / Reports
+# ========================
+*.coverage
+coverage.xml
+*.lcov
+test-output/
+junit.xml
+
+# ========================
+# Custom Expansions
+# (Add per-project ignores here later)
+# ========================
